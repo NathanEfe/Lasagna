@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Vera Lasagna | Authentic Italian Lasagna in Naples</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(226,72,33,0.9) 0%, rgba(190,30,45,0.9) 100%);
+        }
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-red-600 flex items-center">
+                <i data-feather="layers" class="mr-2"></i>
+                La Vera Lasagna
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-red-600 font-medium">Home</a>
+                <a href="#menu" class="hover:text-red-600 transition">Menu</a>
+                <a href="#about" class="hover:text-red-600 transition">About</a>
+                <a href="#gallery" class="hover:text-red-600 transition">Gallery</a>
+                <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-red-600">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-40 flex flex-col items-center justify-center space-y-8">
+        <button id="close-menu" class="absolute top-6 right-6 text-red-600">
+            <i data-feather="x"></i>
+        </button>
+        <a href="#" class="text-2xl text-red-600 font-bold">Home</a>
+        <a href="#menu" class="text-xl hover:text-red-600">Menu</a>
+        <a href="#about" class="text-xl hover:text-red-600">About</a>
+        <a href="#gallery" class="text-xl hover:text-red-600">Gallery</a>
+        <a href="#contact" class="text-xl hover:text-red-600">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center justify-center text-white parallax" style="background-image: url('http://static.photos/food/1200x630/5')">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-down">
+                Authentic Italian Lasagna
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto" data-aos="fade-down" data-aos-delay="200">
+                Family recipes passed down for generations in the heart of Naples
+            </p>
+            <div data-aos="fade-up" data-aos-delay="400">
+                <a href="#menu" class="bg-white text-red-600 font-bold px-8 py-3 rounded-full hover:bg-gray-100 transition duration-300 inline-block">
+                    View Our Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-6">Our Story</h2>
+                    <p class="text-lg mb-4">
+                        Founded in 1965 by Nonna Maria, La Vera Lasagna has been serving authentic Italian lasagna made with love and tradition.
+                    </p>
+                    <p class="text-lg mb-6">
+                        Every layer of our lasagna tells a story - from the hand-rolled pasta to the slow-cooked ragu and fresh ricotta cheese.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="flex items-center text-yellow-500">
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                        <span class="text-gray-600">4.9/5 (1200+ reviews)</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="rounded-xl overflow-hidden shadow-xl">
+                        <img src="http://static.photos/restaurant/1024x576/10" alt="Our restaurant" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-4" data-aos="fade-up">Our Signature Lasagnas</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    Handcrafted with the finest ingredients imported directly from Italy
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg menu-card transition duration-300" data-aos="fade-up">
+                    <img src="http://static.photos/food/640x360/1" alt="Classic Lasagna" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-red-600">Classic Lasagna</h3>
+                            <span class="font-bold text-gray-800">€14.90</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Traditional recipe with beef ragu, bechamel, and parmesan cheese
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">30 min prep</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Add to order <i data-feather="plus" class="ml-1 w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Menu Item 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg menu-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/2" alt="Vegetarian Lasagna" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-red-600">Vegetarian Lasagna</h3>
+                            <span class="font-bold text-gray-800">€12.90</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Seasonal vegetables, ricotta, mozzarella and tomato sauce
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">25 min prep</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Add to order <i data-feather="plus" class="ml-1 w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Menu Item 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg menu-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/3" alt="Seafood Lasagna" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-red-600">Seafood Lasagna</h3>
+                            <span class="font-bold text-gray-800">€18.90</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Fresh seafood with white wine sauce and creamy bechamel
+                        </p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-500">35 min prep</span>
+                            <button class="text-red-600 hover:text-red-700 font-medium flex items-center">
+                                Add to order <i data-feather="plus" class="ml-1 w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="border-2 border-red-600 text-red-600 font-bold px-8 py-3 rounded-full hover:bg-red-600 hover:text-white transition duration-300 inline-block">
+                    View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-4" data-aos="fade-up">Our Culinary Art</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    A visual journey through our kitchen and dining experience
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in">
+                    <img src="http://static.photos/restaurant/640x360/1" alt="Restaurant interior" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/6" alt="Preparing lasagna" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/food/640x360/7" alt="Fresh ingredients" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in">
+                    <img src="http://static.photos/restaurant/640x360/2" alt="Dining area" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/food/640x360/8" alt="Served dish" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/restaurant/640x360/3" alt="Chef preparing food" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-red-600 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" data-aos="fade-up">What Our Guests Say</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                    The taste of Italy that keeps our customers coming back
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-sm">Marco T.</span>
+                    </div>
+                    <p class="italic">
+                        "The best lasagna I've had outside of my grandmother's kitchen. The flavors are authentic and the atmosphere takes you straight to Naples."
+                    </p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-sm">Sophia L.</span>
+                    </div>
+                    <p class="italic">
+                        "I come here every weekend with my family. The vegetarian lasagna is incredible and my kids love the classic version. Service is always warm and welcoming."
+                    </p>
+                </div>
+                
+                <div class="bg-white bg-opacity-10 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center text-yellow-400 mr-2">
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <span class="text-sm">Alessandro B.</span>
+                    </div>
+                    <p class="italic">
+                        "As an Italian living abroad, this place makes me feel at home. The seafood lasagna is a masterpiece. Grazie for keeping our traditions alive!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-6">Visit Us</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="text-red-600 mr-4 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-lg">Address</h3>
+                                <p class="text-gray-600">Via Roma 123, 80100 Naples, Italy</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="clock" class="text-red-600 mr-4 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-lg">Opening Hours</h3>
+                                <p class="text-gray-600">Tuesday - Sunday: 11:30 AM - 10:30 PM</p>
+                                <p class="text-gray-600">Closed on Mondays</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="text-red-600 mr-4 mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-lg">Reservations</h3>
+                                <p class="text-gray-600">+39 081 123 4567</p>
+                                <p class="text-gray-600">reservations@laveralasagna.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h3 class="font-bold text-lg mb-4">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-red-600 hover:text-red-700">
+                                <i data-feather="instagram" class="w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="text-red-600 hover:text-red-700">
+                                <i data-feather="facebook" class="w-6 h-6"></i>
+                            </a>
+                            <a href="#" class="text-red-600 hover:text-red-700">
+                                <i data-feather="twitter" class="w-6 h-6"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-6">Make a Reservation</h2>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="date" class="block text-gray-700 mb-2">Date</label>
+                                <input type="date" id="date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                            <div>
+                                <label for="time" class="block text-gray-700 mb-2">Time</label>
+                                <input type="time" id="time" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="guests" class="block text-gray-700 mb-2">Number of Guests</label>
+                            <select id="guests" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                                <option>1 person</option>
+                                <option>2 people</option>
+                                <option>3 people</option>
+                                <option>4 people</option>
+                                <option>5+ people</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Special Requests</label>
+                            <textarea id="message" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600"></textarea>
+                        </div>
+                        <button type="submit" class="bg-red-600 text-white font-bold px-8 py-3 rounded-full hover:bg-red-700 transition duration-300 w-full">
+                            Book Table
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sit!4v1629882719341!5m2!1sen!2sit" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold text-red-600 flex items-center">
+                        <i data-feather="layers" class="mr-2"></i>
+                        La Vera Lasagna
+                    </a>
+                    <p class="mt-2 text-gray-400">Authentic Italian lasagna since 1965</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Home</a>
+                    <a href="#menu" class="text-gray-400 hover:text-white transition">Menu</a>
+                    <a href="#about" class="text-gray-400 hover:text-white transition">About</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                    © 2023 La Vera Lasagna. All rights reserved.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenu = document.getElementById('close-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            mobileMenu.classList.add('flex');
+        });
+        
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenu.classList.remove('flex');
+        });
+        
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+    </script>
+    <script>AOS.init();</script>
+    <script>feather.replace();</script>
+</body>
+</html>
